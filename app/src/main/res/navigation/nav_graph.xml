@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.workfolk.feature.account.ui.dashboard.DashboardFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/gigListFragment"
+        android:name="com.example.workfolk.feature.gig.ui.explore.GigListFragment"
+        android:label="@string/title_explore_gigs"
+        tools:layout="@layout/fragment_gig_list" />
+
+    <fragment
+        android:id="@+id/jobListFragment"
+        android:name="com.example.workfolk.feature.job.ui.explore.JobListFragment"
+        android:label="@string/title_explore_jobs"
+        tools:layout="@layout/fragment_job_list" />
+
+    <fragment
+        android:id="@+id/orderListFragment"
+        android:name="com.example.workfolk.feature.order.ui.list.OrderListFragment"
+        android:label="@string/title_orders"
+        tools:layout="@layout/fragment_order_list" />
+
+    <fragment
+        android:id="@+id/myProfileFragment"
+        android:name="com.example.workfolk.feature.account.ui.profile.MyProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_my_profile" />
+
+</navigation>

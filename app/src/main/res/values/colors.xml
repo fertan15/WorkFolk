@@ -2,4 +2,39 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <!-- Brand -->
+    <color name="wf_primary">#076858</color>
+    <color name="wf_primary_dark">#124B43</color>
+    <color name="wf_primary_light">#DDF5EB</color>
+    <color name="wf_secondary">#F4A261</color>
+
+    <!-- Background -->
+    <color name="wf_background">#F5F8F8</color>
+    <color name="wf_surface">#FFFFFF</color>
+    <color name="wf_surface_variant">#EEF4F3</color>
+
+    <!-- Text -->
+    <color name="wf_text_primary">#162E3B</color>
+    <color name="wf_text_secondary">#506676</color>
+    <color name="wf_text_hint">#71858C</color>
+    <color name="wf_text_white">#FFFFFF</color>
+
+    <!-- Border -->
+    <color name="wf_border">#D7E3E4</color>
+    <color name="wf_divider">#E5E7EB</color>
+
+    <!-- Status -->
+    <color name="wf_success">#15803D</color>
+    <color name="wf_error">#DC2626</color>
+    <color name="wf_warning">#B45309</color>
+    <color name="wf_info">#2563EB</color>
+
+    <!-- Status Background -->
+    <color name="wf_success_bg">#DCFCE7</color>
+    <color name="wf_error_bg">#FEE2E2</color>
+    <color name="wf_warning_bg">#FEF3C7</color>
+    <color name="wf_info_bg">#DBEAFE</color>
+
+    <!-- Other -->
+    <color name="wf_transparent">#00000000</color>
 </resources>
