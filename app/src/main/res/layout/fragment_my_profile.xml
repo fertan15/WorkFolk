@@ -44,6 +44,21 @@
         </LinearLayout>
 
     </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEditProfile"
+        style="@style/WFButtonPrimary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/profile_open_edit" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnViewFreelancerProfile"
+        style="@style/WFButtonSecondary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/profile_open_public" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnLogout"

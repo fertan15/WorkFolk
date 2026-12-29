@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="profile_edit_title">Edit Profile</string>
+
+    <string name="profile_edit_description">Manage your personal information and professional details.</string>
+
+    <string name="profile_public_title">Freelancer Profile</string>
+
+    <string name="profile_public_description">Discover freelancer skills, experience, services and reviews.</string>
+
+    <string name="profile_public_id">Freelancer ID: %1$s</string>
+
+    <string name="profile_open_edit">Edit Profile</string>
+
+    <string name="profile_open_public">View Freelancer Profile</string>
+
+    <string name="profile_back">Go Back</string>
+
+    <string name="profile_not_available">Not available</string>
+
+    <string name="profile_personal_information">Personal Information</string>
+
+    <string name="profile_professional_information">Professional Information</string>
+
+    <string name="profile_full_name">Full Name</string>
+
+    <string name="profile_email">Email Address</string>
+
+    <string name="profile_role">Account Role</string>
+
+    <string name="profile_bio">About Me</string>
+
+    <string name="profile_skills">Skills</string>
+
+    <string name="profile_change_photo">Change Photo</string>
+
+    <string name="profile_save_changes">Save Changes</string>
+
+    <string name="profile_update_success">Profile updated successfully.</string>
+
+    <string name="profile_update_failed">Failed to update profile.</string>
+
+    <string name="profile_reviews">Reviews</string>
+
+    <string name="profile_services">Services</string>
+
+    <string name="profile_rating">Rating</string>
+
+</resources>

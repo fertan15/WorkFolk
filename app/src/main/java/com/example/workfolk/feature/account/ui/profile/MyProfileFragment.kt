@@ -8,8 +8,9 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.fragment.findNavController
 import com.example.workfolk.R
 import com.example.workfolk.databinding.FragmentMyProfileBinding
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
-
+import com.example.workfolk.shared.dialog.DialogUtils
+import androidx.navigation.fragment.findNavController
+import com.example.workfolk.feature.account.navigation.AccountNavigator
 class MyProfileFragment : Fragment(R.layout.fragment_my_profile) {
 
     private var _binding: FragmentMyProfileBinding? = null
@@ -25,11 +26,9 @@ class MyProfileFragment : Fragment(R.layout.fragment_my_profile) {
         super.onViewCreated(view, savedInstanceState)
 
         _binding = FragmentMyProfileBinding.bind(view)
-
         viewModel = ViewModelProvider(this)[MyProfileViewModel::class.java]
-
+        setupProfileNavigation()
         setupObserver()
-
         viewModel.loadProfile()
 
         binding.btnLogout.setOnClickListener {
@@ -72,19 +71,30 @@ class MyProfileFragment : Fragment(R.layout.fragment_my_profile) {
 
     private fun showLogoutDialog() {
 
-        MaterialAlertDialogBuilder(requireContext())
-            .setTitle(R.string.account_logout)
-            .setMessage(R.string.confirm_logout)
-            .setNegativeButton(R.string.action_cancel, null)
-            .setPositiveButton(R.string.action_logout) { _, _ ->
-
-                viewModel.logout()
-            }
-            .show()
+        DialogUtils.showLogoutDialog(requireContext()) {
+            viewModel.logout()
+        }
     }
-
     override fun onDestroyView() {
         super.onDestroyView()
         _binding = null
+    }
+
+    private fun setupProfileNavigation() {
+
+        binding.btnEditProfile.setOnClickListener {
+
+            AccountNavigator.openEditProfile(
+                findNavController()
+            )
+        }
+
+        binding.btnViewFreelancerProfile.setOnClickListener {
+
+            AccountNavigator.openFreelancerProfile(
+                findNavController(),
+                "123e4567-e89b-12d3-a456-426614174000"
+            )
+        }
     }
 }
