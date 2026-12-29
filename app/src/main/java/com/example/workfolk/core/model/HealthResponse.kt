@@ -1,4 +1,9 @@
 package com.example.workfolk.core.model
 
-class HealthResponse {
-}
+data class HealthResponse(
+    val success: Boolean,
+    val status: String,
+    val database: String,
+    val environment: String,
+    val aiConfigured: Boolean
+)
