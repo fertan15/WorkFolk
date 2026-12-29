@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="edit_profile_title">Edit Profile</string>
+
+    <string name="edit_profile_back">Go back</string>
+
+    <string name="edit_profile_photo">Profile picture</string>
+
+    <string name="edit_profile_change_photo">Change Photo</string>
+
+    <string name="edit_profile_photo_hint">JPEG, PNG or WebP • Max 5 MB</string>
+
+    <string name="edit_profile_personal">Personal Information</string>
+
+    <string name="edit_profile_professional">Professional Information</string>
+
+    <string name="edit_profile_name">Full Name</string>
+
+    <string name="edit_profile_email">Email Address</string>
+
+    <string name="edit_profile_role">Account Role</string>
+
+    <string name="edit_profile_bio">About Me</string>
+
+    <string name="edit_profile_skills">Skills</string>
+
+    <string name="edit_profile_skills_hint">Separate skills with commas. Maximum 20 skills.</string>
+
+    <string name="edit_profile_save">Save Changes</string>
+
+    <string name="edit_profile_cancel">Cancel</string>
+
+    <string name="edit_profile_success">Profile updated successfully.</string>
+
+    <string name="edit_profile_no_changes">No changes to save.</string>
+
+    <string name="edit_profile_invalid_name">Name must contain 2 to 100 characters.</string>
+
+    <string name="edit_profile_invalid_bio">Bio cannot exceed 1000 characters.</string>
+
+    <string name="edit_profile_invalid_skills">Maximum 20 skills, each up to 50 characters.</string>
+
+    <string name="edit_profile_invalid_photo">Please select a valid JPEG, PNG or WebP image.</string>
+
+    <string name="edit_profile_photo_too_large">Image size must not exceed 5 MB.</string>
+
+    <string name="edit_profile_photo_failed">Unable to read the selected image.</string>
+
+    <string name="edit_profile_failed">Unable to save changes. Please try again.</string>
+
+    <string name="edit_profile_load_failed">Unable to load your profile.</string>
+
+    <string name="edit_profile_network_error">Check your internet connection and try again.</string>
+
+    <string name="edit_profile_partial_success">Profile saved, but photo upload failed. Tap Save Changes to retry.</string>
+
+    <string name="edit_profile_upload_failed">Photo upload failed. Please try again.</string>
+
+    <string name="edit_profile_discard_title">Discard changes?</string>
+
+    <string name="edit_profile_discard_message">Your unsaved changes will be lost.</string>
+
+    <string name="edit_profile_discard">Discard</string>
+
+    <string name="edit_profile_continue">Continue Editing</string>
+
+    <string name="edit_profile_retry">Try Again</string>
+
+    <string name="edit_profile_saving">Saving changes…</string>
+
+    <string name="edit_profile_loading">Loading profile…</string>
+
+    <string name="edit_profile_reading_photo">Preparing photo…</string>
+
+    <string name="edit_profile_remove_selection">Undo photo selection</string>
+
+</resources>
