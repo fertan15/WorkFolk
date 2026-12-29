@@ -1,0 +1,58 @@
+<resources>
+    <string name="p06_title">Freelancer profile</string>
+    <string name="p06_back">Go back</string>
+    <string name="p06_bio">About</string>
+    <string name="p06_no_bio">No bio yet.</string>
+    <string name="p06_skills">Skills</string>
+    <string name="p06_gigs">Active services</string>
+    <string name="p06_reviews">Latest reviews</string>
+    <string name="p06_ai">AI review summary</string>
+    <string name="p06_ai_hint">Based on up to 50 recent reviews. Saved summaries may not include new reviews.</string>
+    <string name="p06_generate">Generate summary</string>
+    <string name="p06_refresh">Refresh summary</string>
+    <string name="p06_ai_error">Summary unavailable. You can still read the reviews below.</string>
+    <string name="p06_login">Sign in again to generate a summary.</string>
+    <string name="p06_quota">Too many requests. Try again later.</string>
+    <string name="p06_missing">Freelancer not found. Check the profile ID.</string>
+    <string name="p06_error">Could not load this section.</string>
+    <string name="p06_empty_gigs">No active services yet.</string>
+    <string name="p06_no_reviews">No reviews yet.</string>
+    <string name="p06_retry">Try again</string>
+    <string name="p06_more">Load more</string>
+    <string name="p06_loading">Loading…</string>
+    <string name="p06_generating">Generating…</string>
+    <string name="p06_author">Client</string>
+    <string name="p06_price">From %1$s · %2$d d</string>
+    <string name="p06_rating">★ %1$.1f / 5   ·   %2$d reviews</string>
+    <string name="p06_one">★ %1$.1f / 5   ·   1 review</string>
+    <string name="p06_review">%1$s   ·   ★ %2$d / 5</string>
+    <style name="P06Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardBackgroundColor">@color/wf_surface</item>
+        <item name="strokeColor">@color/wf_border</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+    <style name="P06Text">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:textColor">@color/wf_text_secondary</item>
+    </style>
+    <style name="P06Heading" parent="P06Text">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/wf_text_primary</item>
+    </style>
+    <style name="P06Button" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textColor">@color/wf_primary_dark</item>
+    </style>
+</resources>
