@@ -8,7 +8,7 @@ data class User(
     val bio: String? = null,
     val skills: List<String> = emptyList(),
     val avatarUrl: String? = null,
-    val ratingAvg: Double? = null,
+    val ratingAvg: Double = 0.0,
     val reviewCount: Int = 0,
     val aiReviewSummary: String? = null,
     val createdAt: String? = null,

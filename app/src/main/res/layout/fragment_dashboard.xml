@@ -1,26 +1,90 @@
-<?xml version="1.0" encoding="utf-8"?>
-
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="@dimen/wf_screen_padding"
-    android:background="@color/wf_background">
-
-    <TextView
-        android:id="@+id/tvTitle"
-        style="@style/WFTextHeading"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/title_dashboard" />
-
-    <TextView
-        android:id="@+id/tvDescription"
-        style="@style/WFTextBody"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="@dimen/wf_space_8"
-        android:text="@string/placeholder_description" />
-
-</LinearLayout>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/homeScroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/wf_background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="18dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <TextView style="@style/P03Title" android:text="@string/p03_brand" android:textSize="24sp"
+                android:textColor="@color/wf_primary" android:layout_width="0dp" android:layout_weight="1"/>
+            <Button android:id="@+id/refresh" style="@style/P03Link" android:text="@string/p03_refresh"/>
+            <com.google.android.material.card.MaterialCardView android:layout_width="48dp" android:layout_height="48dp"
+                app:cardCornerRadius="24dp" app:cardElevation="0dp" app:cardBackgroundColor="@color/wf_primary_light">
+                <ImageView android:id="@+id/avatar" android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:contentDescription="@string/title_profile" android:scaleType="centerInside"
+                    android:focusable="true" android:src="@drawable/ic_profile"/>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+        <ProgressBar android:id="@+id/loading" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="6dp" android:indeterminate="true"/>
+        <TextView android:id="@+id/errorMessage" style="@style/P03Text" android:textColor="@color/wf_error"
+            android:text="@string/p03_error" android:layout_marginTop="8dp" android:visibility="gone"/>
+        <LinearLayout android:id="@+id/body" android:orientation="vertical" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:visibility="gone">
+            <TextView android:id="@+id/hello" style="@style/P03Title" android:textSize="26sp" android:layout_marginTop="18dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:background="@drawable/bg_p03_hero" android:padding="20dp"
+                android:orientation="vertical">
+                <TextView android:id="@+id/role" style="@style/P03Text" android:textColor="#AEF3CE"
+                    android:textSize="11sp" android:letterSpacing="0.13" android:textStyle="bold"/>
+                <TextView android:id="@+id/valueLabel" style="@style/P03Text" android:textColor="#E2FAF2" android:layout_marginTop="14dp"/>
+                <TextView android:id="@+id/value" style="@style/P03Title" android:textColor="#FFFFFF"
+                    android:textSize="29sp" android:layout_marginTop="4dp" android:layout_width="match_parent"/>
+                <TextView android:id="@+id/completed" style="@style/P03Text" android:textColor="#E2FAF2" android:layout_marginTop="6dp"/>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#44FFFFFF" android:layout_marginTop="14dp"/>
+                <TextView android:id="@+id/attention" style="@style/P03Text" android:textColor="#FFFFFF" android:layout_marginTop="12dp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+                <com.google.android.material.card.MaterialCardView style="@style/P03Card"
+                    android:id="@+id/ordersTile" android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_marginEnd="4dp" android:layout_marginStart="2dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="10dp" android:gravity="center">
+                        <TextView android:id="@+id/ordersCount" style="@style/P03Title" android:textColor="@color/wf_primary_dark"/>
+                        <TextView android:id="@+id/ordersLabel" style="@style/P03Text" android:textSize="12sp"
+                            android:gravity="center" android:minLines="2"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView style="@style/P03Card"
+                    android:id="@+id/ownedTile" android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_marginEnd="4dp" android:layout_marginStart="2dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="10dp" android:gravity="center">
+                        <TextView android:id="@+id/ownedCount" style="@style/P03Title" android:textColor="@color/wf_primary_dark"/>
+                        <TextView android:id="@+id/ownedLabel" style="@style/P03Text" android:textSize="12sp"
+                            android:gravity="center" android:minLines="2"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView style="@style/P03Card"
+                    android:id="@+id/proposalsTile" android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_marginEnd="4dp" android:layout_marginStart="2dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="10dp" android:gravity="center">
+                        <TextView android:id="@+id/proposalsCount" style="@style/P03Title" android:textColor="@color/wf_primary_dark"/>
+                        <TextView android:id="@+id/proposalsLabel" style="@style/P03Text" android:textSize="12sp"
+                            android:gravity="center" android:minLines="2"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+            <Button android:id="@+id/primary" style="@style/WFButtonPrimary" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:minHeight="50dp" android:layout_marginTop="14dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:layout_marginTop="12dp">
+                <TextView style="@style/P03Title" android:layout_width="0dp" android:layout_weight="1" android:text="@string/p03_recent"/>
+                <Button android:id="@+id/ordersLink" style="@style/P03Link" android:text="@string/p03_view"/>
+            </LinearLayout>
+            <TextView android:id="@+id/historyStatus" style="@style/P03Text"/>
+            <LinearLayout android:id="@+id/history" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical"/>
+            <TextView android:id="@+id/heading" style="@style/P03Title" android:layout_marginTop="24dp"/>
+            <Button android:id="@+id/project" style="@style/P03Link" android:gravity="start|center_vertical"/>
+            <TextView android:id="@+id/hint" style="@style/P03Text" android:layout_marginTop="6dp"/>
+            <Button android:id="@+id/match" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+            <TextView android:id="@+id/note" style="@style/P03Text" android:textColor="@color/wf_primary_dark"/>
+            <LinearLayout android:id="@+id/listings" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical"/>
+            <Button android:id="@+id/browse" style="@style/P03Link" android:layout_gravity="center_horizontal"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

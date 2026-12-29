@@ -40,4 +40,12 @@
     <string name="placeholder_description">Halaman ini siap dikembangkan.</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Shared UI State -->
+    <string name="wf_loading_message">Sedang memuat data...</string>
+    <string name="wf_empty_title">Belum ada data</string>
+    <string name="wf_empty_message">Data akan muncul di sini.</string>
+    <string name="wf_error_title">Gagal memuat data</string>
+    <string name="wf_error_message">Silakan coba beberapa saat lagi.</string>
+    <string name="wf_retry">Coba Lagi</string>
 </resources>

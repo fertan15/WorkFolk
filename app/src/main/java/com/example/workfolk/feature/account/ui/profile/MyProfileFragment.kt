@@ -8,6 +8,7 @@ import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.viewModels
 import androidx.navigation.fragment.findNavController
+import com.example.workfolk.BuildConfig
 import com.example.workfolk.R
 import com.example.workfolk.core.model.User
 import com.example.workfolk.core.utils.ImageUtils
@@ -43,7 +44,6 @@ class MyProfileFragment :
     }
 
     private fun setupListeners() {
-
         binding.btnEditProfile.setOnClickListener {
 
             refreshOnReturn = true
@@ -64,6 +64,21 @@ class MyProfileFragment :
         binding.btnRetry.setOnClickListener {
             viewModel.loadProfile()
         }
+
+
+        if (BuildConfig.DEBUG) {
+
+            binding.ivAvatar.setOnLongClickListener {
+
+                AccountNavigator.openFreelancerProfile(
+                    findNavController(),
+                    "f2738334-af33-4d2a-a6b8-5bdb9121e30a"
+                )
+
+                true
+            }
+        }
+
     }
 
     private fun observeViewModel() {
