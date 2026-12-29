@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="my_profile_title">My Profile</string>
+
+    <string name="my_profile_subtitle">Manage your personal account and information.</string>
+
+    <string name="my_profile_avatar">Profile picture</string>
+
+    <string name="my_profile_about">About Me</string>
+
+    <string name="my_profile_skills">Skills</string>
+
+    <string name="my_profile_rating">Rating</string>
+
+    <string name="my_profile_reviews">Reviews</string>
+
+    <string name="my_profile_edit">Edit Profile</string>
+
+    <string name="my_profile_logout">Log Out</string>
+
+    <string name="my_profile_client">Client</string>
+
+    <string name="my_profile_freelancer">Freelancer</string>
+
+    <string name="my_profile_empty_bio">Tell us a little about yourself by editing your profile.</string>
+
+    <string name="my_profile_empty_skills">Add your skills to help clients discover your expertise.</string>
+
+    <string name="my_profile_no_rating">—</string>
+
+    <string name="my_profile_loading">Loading your profile…</string>
+
+    <string name="my_profile_error_title">Unable to load profile</string>
+
+    <string name="my_profile_error_message">Something went wrong. Please try again.</string>
+
+    <string name="my_profile_network_error">Unable to connect to the server. Check your connection.</string>
+
+    <string name="my_profile_timeout">The request timed out. Please try again.</string>
+
+    <string name="my_profile_retry">Try Again</string>
+
+    <string name="my_profile_logout_title">Log out of WorkFolk?</string>
+
+    <string name="my_profile_logout_message">You will need to sign in again to access your account.</string>
+
+    <string name="my_profile_cancel">Cancel</string>
+
+    <string name="my_profile_session_expired">Your session has expired. Please sign in again.</string>
+
+</resources>

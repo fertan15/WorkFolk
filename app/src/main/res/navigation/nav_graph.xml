@@ -81,8 +81,7 @@
     <fragment
         android:id="@+id/myProfileFragment"
         android:name="com.example.workfolk.feature.account.ui.profile.MyProfileFragment"
-        android:label="@string/title_profile"
-        tools:layout="@layout/fragment_my_profile">
+        android:label="@string/title_profile">
 
         <action
             android:id="@+id/action_profile_to_login"
@@ -91,5 +90,6 @@
             app:popUpToInclusive="true" />
 
     </fragment>
+
     <include app:graph="@navigation/nav_account" />
 </navigation>
