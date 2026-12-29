@@ -5,7 +5,46 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/dashboardFragment">
+    app:startDestination="@id/loginFragment">
+
+    <!-- Login -->
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.workfolk.feature.account.ui.login.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment"
+            app:launchSingleTop="true" />
+
+        <action
+            android:id="@+id/action_login_to_dashboard"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <!-- Register -->
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.workfolk.feature.account.ui.register.RegisterFragment"
+        android:label="Register"
+        tools:layout="@layout/fragment_register">
+
+        <action
+            android:id="@+id/action_register_to_dashboard"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <!-- Dashboard -->
 
     <fragment
         android:id="@+id/dashboardFragment"
@@ -13,11 +52,15 @@
         android:label="@string/title_dashboard"
         tools:layout="@layout/fragment_dashboard" />
 
+    <!-- Gigs -->
+
     <fragment
         android:id="@+id/gigListFragment"
         android:name="com.example.workfolk.feature.gig.ui.explore.GigListFragment"
         android:label="@string/title_explore_gigs"
         tools:layout="@layout/fragment_gig_list" />
+
+    <!-- Jobs -->
 
     <fragment
         android:id="@+id/jobListFragment"
@@ -25,16 +68,28 @@
         android:label="@string/title_explore_jobs"
         tools:layout="@layout/fragment_job_list" />
 
+    <!-- Orders -->
+
     <fragment
         android:id="@+id/orderListFragment"
         android:name="com.example.workfolk.feature.order.ui.list.OrderListFragment"
         android:label="@string/title_orders"
         tools:layout="@layout/fragment_order_list" />
 
+    <!-- Profile -->
+
     <fragment
         android:id="@+id/myProfileFragment"
         android:name="com.example.workfolk.feature.account.ui.profile.MyProfileFragment"
         android:label="@string/title_profile"
-        tools:layout="@layout/fragment_my_profile" />
+        tools:layout="@layout/fragment_my_profile">
+
+        <action
+            android:id="@+id/action_profile_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+
+    </fragment>
 
 </navigation>

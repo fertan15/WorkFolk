@@ -5,8 +5,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="@dimen/wf_screen_padding"
-    android:background="@color/wf_background">
+    android:background="@color/wf_background"
+    android:padding="@dimen/wf_screen_padding">
 
     <TextView
         android:id="@+id/tvTitle"
@@ -15,12 +15,42 @@
         android:layout_height="wrap_content"
         android:text="@string/title_profile" />
 
-    <TextView
-        android:id="@+id/tvDescription"
-        style="@style/WFTextBody"
+    <com.google.android.material.card.MaterialCardView
+        style="@style/WFCard"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="@dimen/wf_space_8"
-        android:text="@string/placeholder_description" />
+        android:layout_marginTop="@dimen/wf_space_24">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/wf_card_padding">
+
+            <TextView
+                android:id="@+id/tvName"
+                style="@style/WFTextTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/tvRole"
+                style="@style/WFTextBody"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/wf_space_8"
+                android:textColor="@color/wf_primary" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLogout"
+        style="@style/WFButtonDanger"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/wf_space_24"
+        android:text="@string/account_logout" />
 
 </LinearLayout>

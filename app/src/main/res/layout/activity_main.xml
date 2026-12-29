@@ -28,6 +28,7 @@
         android:layout_height="wrap_content"
         android:background="@color/wf_surface"
         android:elevation="8dp"
+        android:visibility="gone"
         app:itemIconSize="24dp"
         app:itemIconTint="@color/bottom_nav_color"
         app:itemTextColor="@color/bottom_nav_color"

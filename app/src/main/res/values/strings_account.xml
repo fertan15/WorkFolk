@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand -->
+    <string name="account_brand">workfolk</string>
+    <string name="account_tagline">Temukan peluang. Wujudkan ide.</string>
+
+    <!-- Login -->
+    <string name="login_title">Selamat datang kembali!</string>
+    <string name="login_description">Masuk untuk melanjutkan aktivitasmu.</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Masuk</string>
+    <string name="login_register">Belum punya akun? Daftar</string>
+
+    <!-- Register -->
+    <string name="register_title">Buat akun baru</string>
+    <string name="register_description">Mulai perjalananmu bersama WorkFolk.</string>
+    <string name="register_name">Nama lengkap</string>
+    <string name="register_email">Email</string>
+    <string name="register_password">Password</string>
+    <string name="register_confirm_password">Konfirmasi password</string>
+    <string name="register_role">Saya ingin bergabung sebagai</string>
+    <string name="register_client">Client</string>
+    <string name="register_freelancer">Freelancer</string>
+    <string name="register_button">Daftar</string>
+    <string name="register_login">Sudah punya akun? Masuk</string>
+    <string name="register_password_hint">Minimal 8 karakter</string>
+
+    <!-- Profile -->
+    <string name="account_logout">Keluar dari akun</string>
+
+</resources>
